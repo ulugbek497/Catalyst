@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo {
+    width: 33.3%;
+    height: 80px;
+ 
+}
+.logo h1 {
+    margin-top: 15px;
+    font-size: 24px;
+    margin-left: 100px;
+}
+.menu {
+    width: 33.3%;
+    height: 80px;
+    
+}
+.menu ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin-top: 20px;
+}
+.btn-header {
+  margin-left: 200px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.btn-header button {
+  width: 100px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+}
+.btn-login {
+    background-color: white;
+    color: black;
+   
+}
+.btn-login:hover {
+    background-color: #f0f0f0;
+}
+.btn-start-free {
+    background-color: #33ff00;
+    color: black;
+    cursor: pointer;
+}
+
